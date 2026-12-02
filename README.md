@@ -1,7 +1,19 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0f172a,100:0891b2&height=220&section=header&text=Bharath%20Kumar%20S&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Data%20Science%20%7C%20Developer%20%7C%20Innovator&descAlignY=60&descSize=17"/>
+<h1 align="center">Bharath Kumar S</h1>
+
+<h3 align="center">
+AI & Data Science | Full-Stack Developer | AI Architecture
+</h3>
+
+<div align="center">
+
+<a href="https://github.com/bharathkumar3251">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=700&height=50&lines=AI+%26+Data+Science+Student;Full-Stack+Developer;AI+Architecture+Enthusiast;3x+National-Level+Hackathon+Finalist;Building+Intelligent+Systems" alt="Typing Animation"/>
+</a>
+
+</div>
 
 <a href="https://github.com/bharathkumar3251">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=700&height=50&lines=AI+%26+Data+Science+Student;Full-Stack+Developer;AI+Architecture+Enthusiast;3x+National-Level+Hackathon+Finalist;Building+Intelligent+Systems" alt="Typing SVG"/>
