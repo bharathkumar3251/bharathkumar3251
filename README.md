@@ -1,22 +1,12 @@
 
 <div align="center">
 
-<h1 align="center">Bharath Kumar S</h1>
+# Bharath Kumar Sakthivel 
 
-<h3 align="center">
-AI & Data Science | Full-Stack Developer | AI Architecture
-</h3>
-
-<div align="center">
+**AI & Data Science | Full-Stack Developer | AI Architecture**
 
 <a href="https://github.com/bharathkumar3251">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=700&height=50&lines=AI+%26+Data+Science+Student;Full-Stack+Developer;AI+Architecture+Enthusiast;3x+National-Level+Hackathon+Finalist;Building+Intelligent+Systems" alt="Typing Animation"/>
-</a>
-
-</div>
-
-<a href="https://github.com/bharathkumar3251">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=700&height=50&lines=AI+%26+Data+Science+Student;Full-Stack+Developer;AI+Architecture+Enthusiast;3x+National-Level+Hackathon+Finalist;Building+Intelligent+Systems" alt="Typing SVG"/>
 </a>
 
 <br/>
@@ -31,6 +21,8 @@ AI & Data Science | Full-Stack Developer | AI Architecture
 </div>
 
 ---
+
+
 
 ## About Me
 
